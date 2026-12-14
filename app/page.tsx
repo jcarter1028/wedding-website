@@ -229,7 +229,7 @@ export default function Home() {
 
         {/* Timeline */}
         <section className="relative py-12 sm:py-16">
-          <div className="absolute iFWhat next?nset-0 bg-black/40" />
+          <div className="absolute inset-0 bg-black/40" />
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -323,7 +323,7 @@ export default function Home() {
 
         {/* FAQs */}
         <section className="relative py-12 sm:py-16">
-          <div className="absolute inset-0 bg-black/40" />
+          <div className="absolute inset-0 bg-black/50" />
           <motion.div
             initial={{ opacity: 0, y: 50 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -377,7 +377,7 @@ export default function Home() {
               What next?
             </h2>
             <p className="text-base sm:text-lg md:text-xl text-white/90 mb-6 sm:mb-8 max-w-2xl mx-auto leading-relaxed px-4">
-              Please complete RSVPs by December 1st 2026, so we can figure out
+              Please complete RSVPs by January 1st 2027, so we can figure out
               accommodation logistics in the mountain for everyone.
             </p>
             <Link
